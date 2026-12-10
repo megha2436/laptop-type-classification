@@ -17,3 +17,4 @@ This project uses machine learning algorithms to classify laptop types based on 
 
 ## Project Objective
 To compare the classification accuracy of five machine learning algorithms and identify how effectively they predict laptop categories based on technical specifications.
+https://colab.research.google.com/github/megha2436/laptop-type-classification/blob/main/untitled.ipynb
